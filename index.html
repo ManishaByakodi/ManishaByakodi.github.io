@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -105,13 +106,93 @@
     .profile-facts h3{font-family:var(--serif);font-size:23px;margin-bottom:17px}
     .fact{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}
     .fact span:first-child{color:var(--muted)}.fact strong{text-align:right;font-weight:600}
-    .credential-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:70px}
-    .credential-block h3{font-family:var(--serif);font-size:24px;margin-bottom:19px}
-    .credential-row{padding:14px 0;border-top:1px solid var(--line)}
-    .credential-row strong{display:block;font-size:14px}
-    .credential-row span{color:var(--muted);font-size:14px}
-    .achievement-list{color:var(--muted);font-size:14px;line-height:1.9;padding-left:17px}
-    .achievement-list li{padding-left:4px;margin-bottom:8px}
+
+    /* EDUCATION, CERTIFICATIONS & ACHIEVEMENTS */
+
+    .credentials-content{
+      display:flex;
+      flex-direction:column;
+      gap:62px;
+    }
+    .credentials-group{
+      width:100%;
+    }
+    .credentials-group-heading{
+      display:flex;
+      align-items:baseline;
+      justify-content:space-between;
+      gap:24px;
+      padding-bottom:17px;
+      border-bottom:1px solid rgba(32,58,95,.3);
+    }
+    .credentials-group-heading h3{
+      font-family:var(--serif);
+      font-size:25px;
+      color:var(--navy);
+      font-weight:400;
+    }
+    .credentials-group-heading span{
+      color:var(--muted);
+      font-size:11px;
+      font-weight:700;
+      letter-spacing:.13em;
+      text-transform:uppercase;
+    }
+    .credential-horizontal-row,
+    .achievement-row{
+      display:grid;
+      grid-template-columns:minmax(220px,.85fr) minmax(0,2fr);
+      gap:38px;
+      padding:25px 0;
+      border-bottom:1px solid var(--line);
+    }
+    .credential-primary,
+    .achievement-title{
+      display:flex;
+      flex-direction:column;
+      gap:7px;
+    }
+    .credential-primary strong,
+    .achievement-title strong{
+      color:var(--navy);
+      font-family:var(--serif);
+      font-size:18px;
+      font-weight:400;
+      line-height:1.4;
+    }
+    .credential-meta,
+    .achievement-title span{
+      color:var(--muted);
+      font-size:12px;
+      line-height:1.65;
+    }
+    .achievement-title span{
+      font-size:11px;
+      letter-spacing:.07em;
+      text-transform:uppercase;
+    }
+    .credential-description,
+    .achievement-detail{
+      color:#596577;
+      font-size:14px;
+      line-height:1.8;
+    }
+    .credential-description p,
+    .achievement-detail p{
+      margin:0;
+    }
+    .credential-description .relevance,
+    .achievement-detail .capability{
+      margin-top:8px;
+      color:var(--navy);
+      font-size:13px;
+      line-height:1.75;
+    }
+    .credential-description .relevance strong,
+    .achievement-detail .capability strong{
+      font-weight:700;
+    }
+
     .contact-section{background:var(--navy-dark);color:var(--white);border-bottom:0}
     .contact-section .section-kicker{color:#e3b77d}
     .contact-section .section-title{max-width:700px}
@@ -124,12 +205,14 @@
     .footer-content{display:flex;justify-content:space-between;gap:20px;font-size:12px}
     .footer-name{color:var(--white);font-weight:700}
     .footer-links{display:flex;gap:16px}.footer-links a:hover{color:var(--white)}
+
     @media(max-width:850px){
       .hero-grid{grid-template-columns:1fr;gap:38px}.glance{position:static}
       .section-heading{grid-template-columns:1fr;gap:15px}
       .case-card{grid-template-columns:40px minmax(0,1fr)}.case-cta{grid-column:2;justify-self:start}
       .about-grid{gap:42px}.artifact-grid{grid-template-columns:repeat(2,1fr)}
       .experience-content{padding-left:0}.experience-summary{grid-template-columns:150px minmax(0,1fr)}
+      .credential-horizontal-row,.achievement-row{grid-template-columns:minmax(180px,.8fr) minmax(0,1.5fr);gap:25px}
     }
     @media(max-width:650px){
       .container{width:88%}nav{min-height:68px;flex-wrap:wrap;padding:13px 0;gap:10px}
@@ -143,8 +226,13 @@
       .case-card h3{font-size:24px}.experience-summary{grid-template-columns:1fr;gap:4px}
       .experience-toggle summary{align-items:flex-start}.experience-role{font-size:22px}
       .capability-grid{grid-template-columns:1fr 1fr}.capability{min-height:155px;padding:17px}
-      .about-grid,.credential-grid{grid-template-columns:1fr;gap:38px}
+      .about-grid{grid-template-columns:1fr;gap:38px}
       .artifact-grid{grid-template-columns:1fr}.footer-content{flex-direction:column;gap:8px}
+      .credentials-content{gap:46px}
+      .credentials-group-heading{align-items:flex-start;flex-direction:column;gap:6px}
+      .credential-horizontal-row,.achievement-row{grid-template-columns:1fr;gap:11px;padding:21px 0}
+      .credential-primary strong,.achievement-title strong{font-size:17px}
+      .credential-description,.achievement-detail{font-size:13px}
     }
     @media(max-width:390px){.capability-grid{grid-template-columns:1fr}.hero-actions .button{width:100%}}
   </style>
@@ -264,7 +352,7 @@
         </div>
       </div>
     </section>
-
+<!--
     <section id="artifacts" class="artifacts-section">
       <div class="container">
         <div class="section-heading">
@@ -281,7 +369,7 @@
         </div>
       </div>
     </section>
-<!--
+
     <section id="experience">
       <div class="container">
         <div class="section-heading">
@@ -374,30 +462,255 @@
       </div>
     </section>
 
+    <!-- EDUCATION, LEARNING & ACHIEVEMENTS -->
     <section class="credentials">
       <div class="container">
+
         <div class="section-heading">
-          <div><div class="section-kicker">Credentials / 06</div><h2 class="section-title">Education, learning<br>& achievements.</h2></div>
-          <p class="section-intro">A foundation in engineering and technology, strengthened by postgraduate study, product-focused learning and recognition for analytical and communication skills.</p>
+          <div>
+            <div class="section-kicker">Credentials / 06</div>
+            <h2 class="section-title">Education, learning<br>& achievements.</h2>
+          </div>
+          <p class="section-intro">
+            An engineering and research foundation, complemented by
+            continuous learning in AI, Agile delivery and business
+            intelligence — and recognition for analytical thinking,
+            communication and leadership.
+          </p>
         </div>
-        <div class="credential-grid">
-          <div class="credential-block">
-            <h3>Education & certifications</h3>
-            <div class="credential-row"><strong>Master of Technology</strong><span>Indian Institute of Technology, Bombay · 2019–2021 · CPI 9.42/10</span></div>
-            <div class="credential-row"><strong>Bachelor of Engineering</strong><span>BVB College of Engineering & Technology · 2014–2018 · CPI 9.42/10 · Silver Medalist</span></div>
-            <div class="credential-row"><strong>IBM — AI Product Manager</strong><span>In progress</span></div>
-            <div class="credential-row"><strong>Agile with Atlassian Jira</strong><span>Atlassian</span></div>
-            <div class="credential-row"><strong>Professional Certificate — Google Business Intelligence</strong><span>Google</span></div>
+
+        <div class="credentials-content">
+
+          <!-- ACADEMIC BACKGROUND -->
+
+          <div class="credentials-group">
+            <div class="credentials-group-heading">
+              <h3>Academic background</h3>
+              <span>Education / 01</span>
+            </div>
+
+            <div class="credential-horizontal-row">
+              <div class="credential-primary">
+                <strong>Master of Technology</strong>
+                <span class="credential-meta">Biomedical Engineering · IIT Bombay</span>
+                <span class="credential-meta">2019–2021 · CPI: 9.42/10</span>
+              </div>
+              <div class="credential-description">
+                <p>
+                  Postgraduate specialisation in biomedical engineering,
+                  supported by research-oriented learning in biomedical
+                  systems, nanotechnology, experimental techniques and
+                  quantitative analysis.
+                </p>
+                <p class="relevance">
+                  <strong>Product management relevance:</strong>
+                  Builds technical fluency, analytical problem-solving
+                  and the ability to evaluate complex technologies —
+                  useful when translating technical possibilities into
+                  product opportunities and strategic decisions.
+                </p>
+              </div>
+            </div>
+
+            <div class="credential-horizontal-row">
+              <div class="credential-primary">
+                <strong>Bachelor of Engineering</strong>
+                <span class="credential-meta">
+                  Biotechnology · B. V. Bhoomaraddi College of
+                  Engineering & Technology
+                </span>
+                <span class="credential-meta">
+                  2014–2018 · CPI: 9.42/10 · Silver Medalist
+                </span>
+              </div>
+              <div class="credential-description">
+                <p>
+                  Engineering foundation combining biotechnology,
+                  research methods and analytical coursework with
+                  management theory, financial management and
+                  professional communication.
+                </p>
+                <p class="relevance">
+                  <strong>Product management relevance:</strong>
+                  Develops structured problem-solving, research
+                  orientation and an understanding of management
+                  and financial fundamentals — supporting product
+                  evaluation, business trade-offs and stakeholder
+                  communication.
+                </p>
+              </div>
+            </div>
           </div>
-          <div class="credential-block">
-            <h3>Awards and Achievements</h3>
-            <ul class="achievement-list">
-              <li><strong>Analytical Excellence Award</strong> — recognized for data-driven product strategy at Inogic, Employee Appreciation Day 2025.</li>
-              <li><strong>Best Oral Presentation</strong> — international speaker at SciCon.</li>
-              <li><strong>Event leadership</strong> — organized “Phagocytosis”, with 1,000+ attendees and 40+ stalls.</li>
-              <li><strong>Sports</strong> — state-level Karate first place; inter-company cricket and throwball winner.</li>
-            </ul>
+
+          <!-- PROFESSIONAL CERTIFICATIONS -->
+
+          <div class="credentials-group">
+            <div class="credentials-group-heading">
+              <h3>Professional certifications</h3>
+              <span>Continuous learning / 02</span>
+            </div>
+
+            <div class="credential-horizontal-row">
+              <div class="credential-primary">
+                <strong>AI Product Manager</strong>
+                <span class="credential-meta">IBM · In progress</span>
+              </div>
+              <div class="credential-description">
+                <p>
+                  Covers AI product strategy, product planning,
+                  product lifecycle management, generative AI,
+                  responsible AI and AI commercialisation.
+                </p>
+                <p class="relevance">
+                  <strong>Product management relevance:</strong>
+                  Strengthens the ability to identify AI use cases,
+                  evaluate product opportunities and connect AI
+                  capabilities with customer needs, business value
+                  and responsible product development.
+                </p>
+              </div>
+            </div>
+
+            <div class="credential-horizontal-row">
+              <div class="credential-primary">
+                <strong>Agile with Atlassian Jira</strong>
+                <span class="credential-meta">Atlassian · Certificate</span>
+              </div>
+              <div class="credential-description">
+                <p>
+                  Covers Agile fundamentals, Scrum and Kanban
+                  methodologies, Jira boards, workflow management
+                  and backlog practices.
+                </p>
+                <p class="relevance">
+                  <strong>Product management relevance:</strong>
+                  Supports effective backlog organisation, sprint
+                  planning and cross-functional execution — helping
+                  translate product priorities into structured
+                  engineering delivery.
+                </p>
+              </div>
+            </div>
+
+            <div class="credential-horizontal-row">
+              <div class="credential-primary">
+                <strong>Google Business Intelligence</strong>
+                <span class="credential-meta">Google · Professional Certificate</span>
+              </div>
+              <div class="credential-description">
+                <p>
+                  Covers SQL, data modelling, ETL processes,
+                  business intelligence, data visualisation,
+                  dashboards and reporting.
+                </p>
+                <p class="relevance">
+                  <strong>Product management relevance:</strong>
+                  Strengthens data-driven product decision-making
+                  through the ability to interpret business metrics,
+                  build meaningful dashboards and communicate
+                  actionable insights to stakeholders.
+                </p>
+              </div>
+            </div>
           </div>
+
+          <!-- RECOGNITION & ACHIEVEMENTS -->
+
+          <div class="credentials-group">
+            <div class="credentials-group-heading">
+              <h3>Recognition & achievements</h3>
+              <span>Beyond the role / 03</span>
+            </div>
+
+            <div class="achievement-row">
+              <div class="achievement-title">
+                <strong>Analytical Excellence Award</strong>
+                <span>Inogic · 2025</span>
+              </div>
+              <div class="achievement-detail">
+                <p>
+                  Recognised on Employee Appreciation Day 2025 for
+                  data-driven product strategy, analytical contribution
+                  and business solutions. The recognition reflects
+                  the ability to use structured analysis to understand
+                  business challenges and support informed decisions.
+                </p>
+                <p class="capability">
+                  <strong>Demonstrates:</strong>
+                  Data-driven decision-making, analytical thinking,
+                  business understanding and strategic problem-solving.
+                </p>
+              </div>
+            </div>
+
+            <div class="achievement-row">
+              <div class="achievement-title">
+                <strong>Best Oral Presentation</strong>
+                <span>SciCon · International Conference · 2017</span>
+              </div>
+              <div class="achievement-detail">
+                <p>
+                  Received the Best Oral Presentation Award for
+                  presenting research work at an international
+                  scientific conference. The recognition highlights
+                  the ability to structure complex information,
+                  communicate research findings and engage an
+                  audience with evidence-based insights.
+                </p>
+                <p class="capability">
+                  <strong>Demonstrates:</strong>
+                  Executive communication, presentation skills,
+                  structured storytelling and the ability to simplify
+                  complex technical concepts.
+                </p>
+              </div>
+            </div>
+
+            <div class="achievement-row">
+              <div class="achievement-title">
+                <strong>Event Leadership</strong>
+                <span>Phagocytosis · 1,000+ attendees</span>
+              </div>
+              <div class="achievement-detail">
+                <p>
+                  Organised Phagocytosis, an event that brought
+                  together 1,000+ attendees and 40+ stalls.
+                  Coordinating an event at this scale required
+                  planning, coordination and managing multiple
+                  participants and moving parts towards a shared
+                  outcome.
+                </p>
+                <p class="capability">
+                  <strong>Demonstrates:</strong>
+                  Stakeholder coordination, event execution,
+                  ownership, organisational skills and the ability
+                  to manage complex activities at scale.
+                </p>
+              </div>
+            </div>
+
+            <div class="achievement-row">
+              <div class="achievement-title">
+                <strong>Sports & Team Achievement</strong>
+                <span>State-level & inter-company</span>
+              </div>
+              <div class="achievement-detail">
+                <p>
+                  Secured first place in State-Level Karate and
+                  achieved winner positions in inter-company cricket
+                  and throwball competitions. These achievements
+                  reflect individual discipline alongside the ability
+                  to contribute to team performance.
+                </p>
+                <p class="capability">
+                  <strong>Demonstrates:</strong>
+                  Discipline, resilience, commitment, teamwork
+                  and a collaborative approach to shared goals.
+                </p>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
