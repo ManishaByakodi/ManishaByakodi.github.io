@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manisha Byakodi — Professional Experience in Enterprise AI, CRM, SaaS, E-commerce and Product Management.">
+  <title>Professional Experience | Manisha Byakodi</title>
+
+  <style>
+    :root {
+      --paper: #f8f7f3;
+      --surface: #ffffff;
+      --ink: #17283e;
+      --navy: #183653;
+      --blue: #315d82;
+      --muted: #687582;
+      --line: #dce2e6;
+      --accent: #b66e50;
+      --accent-light: #f2e6df;
+      --blue-light: #eaf0f5;
+      --soft: #f1f3f4;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Calibri, "Segoe UI", sans-serif;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 64px));
+      margin: 0 auto;
+    }
+
+    /* Header */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 247, 243, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.5px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .back-button,
+    .email-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    .back-button {
+      color: var(--navy);
+      border: 1px solid var(--line);
+    }
+
+    .back-button:hover {
+      background: var(--blue-light);
+    }
+
+    .email-button {
+      color: white;
+      background: var(--navy);
+      border: 1px solid var(--navy);
+    }
+
+    .email-button:hover {
+      background: var(--blue);
+    }
+
+    /* Page introduction */
+
+    .page-hero {
+      padding: 92px 0 68px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(43px, 6vw, 68px);
+      font-weight: 500;
+      letter-spacing: -2px;
+      line-height: 1.08;
+    }
+
+    .page-subtitle {
+      margin-top: 18px;
+      color: var(--blue);
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .page-description {
+      max-width: 760px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 27px;
+    }
+
+    .hero-tags span {
+      padding: 7px 12px;
+      background: var(--blue-light);
+      color: var(--navy);
+      border-radius: 2px;
+      font-size: 13px;
+    }
+
+    /* Impact metrics */
+
+    .impact {
+      padding: 42px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .impact-item {
+      padding-right: 16px;
+      border-right: 1px solid var(--line);
+    }
+
+    .impact-item:last-child {
+      border-right: none;
+    }
+
+    .impact-number {
+      display: block;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 42px;
+      line-height: 1.1;
+    }
+
+    .impact-label {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Sections */
+
+    .section {
+      padding: 78px 0;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 85px;
+    }
+
+    .section-heading {
+      max-width: 750px;
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(34px, 4vw, 46px);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -1px;
+    }
+
+    .section-intro {
+      margin-top: 15px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.75;
+    }
+
+    /* Experience */
+
+    .experience {
+      margin-bottom: 68px;
+    }
+
+    .experience:last-child {
+      margin-bottom: 0;
+    }
+
+    .experience-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .company {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .role {
+      margin-top: 7px;
+      color: var(--blue);
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .employment-meta {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .date {
+      flex-shrink: 0;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .experience-summary {
+      max-width: 900px;
+      margin: 22px 0 25px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .subheading {
+      margin: 28px 0 15px;
+      color: var(--navy);
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .responsibility-list {
+      display: grid;
+      gap: 14px;
+      list-style: none;
+    }
+
+    .responsibility-list li {
+      position: relative;
+      padding-left: 21px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .responsibility-list li::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      left: 0;
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .responsibility-list strong {
+      color: var(--ink);
+    }
+
+    /* Featured project */
+
+    .featured-project {
+      margin-top: 32px;
+      padding: 31px;
+      background: var(--navy);
+      color: white;
+      border-radius: 4px;
+    }
+
+    .project-eyebrow {
+      color: #e3b49e;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+
+    .featured-project h3 {
+      max-width: 750px;
+      margin-top: 12px;
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .featured-project > p {
+      max-width: 800px;
+      margin-top: 14px;
+      color: #d5dfe7;
+      line-height: 1.75;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .project-tags span {
+      padding: 5px 10px;
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 2px;
+      color: #e7edf1;
+      font-size: 12px;
+    }
+
+    .project-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .project-stat strong {
+      display: block;
+      color: white;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 500;
+    }
+
+    .project-stat span {
+      display: block;
+      margin-top: 5px;
+      color: #c7d3dc;
+      font-size: 13px;
+    }
+
+    /* Supporting projects */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .project-card {
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 3px;
+    }
+
+    .project-card-label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .project-card h3 {
+      margin-top: 9px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .project-card p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* Product lifecycle */
+
+    .lifecycle {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 23px;
+    }
+
+    .lifecycle-item {
+      padding: 16px;
+      background: var(--blue-light);
+      border-top: 2px solid var(--blue);
+    }
+
+    .lifecycle-item span {
+      display: block;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .lifecycle-item strong {
+      display: block;
+      margin-top: 6px;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .lifecycle-item p {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    /* Softogrid metrics */
+
+    .outcome-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 25px 0;
+    }
+
+    .outcome {
+      padding: 18px;
+      background: var(--blue-light);
+      border-left: 3px solid var(--blue);
+    }
+
+    .outcome strong {
+      display: block;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 500;
+    }
+
+    .outcome span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    /* Herbalife case study */
+
+    .case-study {
+      margin-top: 30px;
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+    }
+
+    .case-study-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .case-study-label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .case-study h3 {
+      margin-top: 9px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    .case-study-date {
+      flex-shrink: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .case-study > p {
+      margin-top: 14px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .case-study-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 23px;
+    }
+
+    .case-study-step {
+      padding-top: 15px;
+      border-top: 1px solid var(--line);
+    }
+
+    .case-study-step span {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .case-study-step h4 {
+      margin-top: 6px;
+      color: var(--navy);
+      font-size: 15px;
+    }
+
+    .case-study-step p {
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .case-study-note {
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: var(--soft);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    /* Additional experience */
+
+    .additional-experience {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .additional-item {
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+
+    .additional-item h3 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    .additional-role {
+      margin-top: 5px;
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .additional-date {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .additional-item p {
+      margin-top: 11px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* Education */
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .education-card {
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+
+    .education-card h3 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    .education-card p {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .grade {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 5px 10px;
+      background: var(--accent-light);
+      color: #85513b;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .cert-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 20px;
+    }
+
+    .cert-list span {
+      padding: 8px 12px;
+      background: var(--soft);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      font-size: 13px;
+    }
+
+    /* Footer */
+
+    footer {
+      padding: 22px 0;
+      background: var(--navy);
+      color: #d5dfe7;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 800px) {
+      .container {
+        width: min(100% - 40px, var(--max-width));
+      }
+
+      .impact-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+      }
+
+      .impact-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .lifecycle {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .experience-header {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .date {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 580px) {
+      body {
+        font-size: 16px;
+      }
+
+      .container {
+        width: calc(100% - 36px);
+      }
+
+      .header-inner {
+        min-height: 68px;
+      }
+
+      .brand {
+        font-size: 19px;
+      }
+
+      .header-actions {
+        gap: 7px;
+      }
+
+      .back-button,
+      .email-button {
+        padding: 8px 10px;
+        font-size: 12px;
+      }
+
+      .page-hero {
+        padding: 62px 0 48px;
+      }
+
+      h1 {
+        font-size: 44px;
+        letter-spacing: -1.5px;
+      }
+
+      .page-subtitle {
+        font-size: 17px;
+      }
+
+      .page-description {
+        font-size: 16px;
+      }
+
+      .impact-number {
+        font-size: 35px;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .project-grid,
+      .additional-experience,
+      .education-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .featured-project,
+      .case-study {
+        padding: 22px;
+      }
+
+      .featured-project h3 {
+        font-size: 27px;
+      }
+
+      .project-stats,
+      .outcome-strip,
+      .case-study-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-stat {
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+      }
+
+      .project-stat:last-child {
+        border-bottom: none;
+      }
+
+      .case-study-top {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .lifecycle {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER: NAME, BACK BUTTON AND EMAIL ONLY -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="brand">Manisha Byakodi</a>
+
+      <div class="header-actions">
+        <a href="index.html" class="back-button">← Back to Portfolio</a>
+        <a href="mailto:manishabyakodi@outlook.com" class="email-button">Email ↗</a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- PAGE INTRODUCTION -->
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="eyebrow">Portfolio · Career Journey</div>
+
+        <h1>Professional Experience</h1>
+
+        <p class="page-subtitle">
+          Professional Experience Highlights & Owned Product Impact
+        </p>
+
+        <p class="page-description">
+          A closer look at the professional journey across enterprise AI SAAS,
+          CRM platforms, B2B e-commerce, Healthcare and digital transformation.
+          Explore the products contributed to, the problems 
+          helped solve and the outcomes delivered through product
+          thinking, customer understanding and cross-functional execution.
+        </p>
+
+        <div class="hero-tags">
+          <span>Enterprise AI & SaaS</span>
+          <span>CRM Product Management</span>
+          <span>E-commerce</span>
+          <span>Digital Transformation</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- IMPACT HIGHLIGHTS -->
+    <section class="impact">
+      <div class="container">
+
+        <div class="impact-grid">
+
+          <div class="impact-item">
+            <span class="impact-number">0 → 1</span>
+            <span class="impact-label">AI-powered Next Best Action product launch</span>
+          </div>
+
+          <div class="impact-item">
+            <span class="impact-number">25%</span>
+            <span class="impact-label">User adoption across scaled product features</span>
+          </div>
+
+          <div class="impact-item">
+            <span class="impact-number">45%</span>
+            <span class="impact-label">Increase in B2B digital platform adoption</span>
+          </div>
+
+          <div class="impact-item">
+            <span class="impact-number">24%</span>
+            <span class="impact-label">Reduction in shopping cart abandonment</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-kicker">Career Highlights</div>
+          <h2>Building products. Solving problems. Delivering impact.</h2>
+          <p class="section-intro">
+            My most significant product and delivery experience comes
+            from working across enterprise CRM products at Inogic and
+            large-scale B2B e-commerce initiatives at Softogrid.
+          </p>
+        </div>
+
+        <!-- INOGIC -->
+        <article class="experience">
+
+          <div class="experience-header">
+            <div>
+              <h3 class="company">Inogic Tech Pvt. Ltd.</h3>
+              <div class="role">Associate Product Manager</div>
+              <div class="employment-meta">Full-time · On-site · India</div>
+            </div>
+
+            <div class="date">August 2024 – September 2026</div>
+          </div>
+
+          <p class="experience-summary">
+            Worked across enterprise CRM products, AI-powered recommendations,
+            customer communication and data quality solutions. Contributed
+            to product strategy, customer discovery, product definition,
+            feature prioritization and end-to-end delivery in the
+            Microsoft Dynamics 365 ecosystem.
+          </p>
+
+          <h4 class="subheading">Key responsibilities & achievements</h4>
+
+          <ul class="responsibility-list">
+
+            <li>
+              <strong>0-to-1 AI Product Launch:</strong>
+              Led the launch of Next Best Action by defining the product
+              vision, authoring PRDs and coordinating cross-functional
+              teams, resulting in a new revenue-generating product asset.
+            </li>
+
+            <li>
+              <strong>Product Growth & Adoption:</strong>
+              Scaled six pilot product features from beta to production,
+              achieving 25% user adoption within two quarters and
+              increasing active platform engagement by 10%.
+            </li>
+
+            <li>
+              <strong>Cross-functional Leadership:</strong>
+              Coordinated collaboration across a 40+ member engineering,
+              QA and go-to-market organization, contributing to a
+              25% improvement in sprint delivery speed.
+            </li>
+
+            <li>
+              <strong>Product Ownership:</strong>
+              Owned end-to-end development of DeDupeD and WhatsApp4Dynamics,
+              delivering advanced duplicate detection, record merging,
+              skill-based routing and automated survey triggers.
+            </li>
+
+            <li>
+              <strong>Customer Discovery:</strong>
+              Conducted discovery sessions with global enterprise clients
+              to understand workflows and pain points, translating
+              customer insights into product features and improvements.
+            </li>
+
+          </ul>
+
+          <!-- FEATURED NEXT BEST ACTION PROJECT -->
+          <div class="featured-project">
+
+            <div class="project-eyebrow">Featured Product · AI · 0-to-1 Launch</div>
+
+            <h3>Next Best Action — AI Recommendation App</h3>
+
+            <p>
+              An AI/ML-powered productivity solution integrated with
+              Microsoft Dynamics 365. The product analyzes historical
+              CRM data and engagement signals to deliver contextual,
+              actionable task recommendations for sales and service teams.
+            </p>
+
+            <div class="project-tags">
+              <span>AI/ML</span>
+              <span>Microsoft Dynamics 365</span>
+              <span>Product Strategy</span>
+              <span>PRD</span>
+              <span>UX Prototyping</span>
+              <span>UAT</span>
+            </div>
+
+            <div class="project-stats">
+
+              <div class="project-stat">
+                <strong>0 → 1</strong>
+                <span>Product launch contribution</span>
+              </div>
+
+              <div class="project-stat">
+                <strong>Dec 2025 – Jun 2026</strong>
+                <span>Project timeline</span>
+              </div>
+
+              <div class="project-stat">
+                <strong>AI/ML</strong>
+                <span>Predictive recommendations and engagement signals</span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <h4 class="subheading">Product ownership across key stages</h4>
+
+          <div class="lifecycle">
+
+            <div class="lifecycle-item">
+              <span>01 · DISCOVER</span>
+              <strong>Opportunity & Research</strong>
+              <p>Customer discovery, competitor analysis and problem identification.</p>
+            </div>
+
+            <div class="lifecycle-item">
+              <span>02 · DEFINE</span>
+              <strong>Product Definition</strong>
+              <p>Product vision, PRDs, user stories and MVP prioritization.</p>
+            </div>
+
+            <div class="lifecycle-item">
+              <span>03 · DELIVER</span>
+              <strong>Product Execution</strong>
+              <p>UX prototypes and coordination with engineering and QA.</p>
+            </div>
+
+            <div class="lifecycle-item">
+              <span>04 · LAUNCH</span>
+              <strong>Validation & Release</strong>
+              <p>Acceptance criteria, UAT, product readiness and launch support.</p>
+            </div>
+
+          </div>
+
+          <h4 class="subheading">Other products owned</h4>
+
+          <div class="project-grid">
+
+            <div class="project-card">
+              <div class="project-card-label">CRM Data Quality</div>
+              <h3>DeDupeD</h3>
+              <p>
+                Owned product development for a CRM data deduplication
+                solution, working on advanced duplicate detection and
+                record-merging capabilities to improve enterprise
+                customer data quality.
+              </p>
+            </div>
+
+            <div class="project-card">
+              <div class="project-card-label">Customer Communication</div>
+              <h3>WhatsApp4Dynamics</h3>
+              <p>
+                Owned product development for a WhatsApp integration
+                with Microsoft Dynamics 365, contributing to capabilities
+                such as skill-based routing and automated survey triggers
+                to streamline customer support workflows.
+              </p>
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- SOFTOGRID -->
+        <article class="experience">
+
+          <div class="experience-header">
+            <div>
+              <h3 class="company">Softogrid Solutions Pvt. Ltd.</h3>
+              <div class="role">Business Analyst</div>
+              <div class="employment-meta">Full-time · Remote · India</div>
+            </div>
+
+            <div class="date">August 2021 – August 2024</div>
+          </div>
+
+          <p class="experience-summary">
+            Worked on B2B e-commerce platforms and enterprise digital
+            transformation initiatives. Bridged business requirements
+            and technical execution by collaborating with international
+            clients, Product Owners and engineering teams to define
+            requirements, manage delivery and validate product functionality.
+          </p>
+
+          <div class="outcome-strip">
+
+            <div class="outcome">
+              <strong>45%</strong>
+              <span>Increase in digital platform adoption through custom workflows</span>
+            </div>
+
+            <div class="outcome">
+              <strong>24%</strong>
+              <span>Reduction in shopping cart abandonment</span>
+            </div>
+
+            <div class="outcome">
+              <strong>20%</strong>
+              <span>Reduction in post-sprint rework</span>
+            </div>
+
+          </div>
+
+          <h4 class="subheading">Key responsibilities & achievements</h4>
+
+          <ul class="responsibility-list">
+
+            <li>
+              <strong>Requirements & Product Delivery:</strong>
+              Managed the B2B e-commerce requirements lifecycle through
+              Jira, collaborating with stakeholders to deliver custom
+              workflows that increased digital platform adoption by 45%.
+            </li>
+
+            <li>
+              <strong>Agile Execution:</strong>
+              Managed the Jira backlog, facilitated grooming sessions
+              and acted as the bridge between business stakeholders
+              and technical teams to maintain sprint alignment.
+            </li>
+
+            <li>
+              <strong>Checkout Optimization & UAT:</strong>
+              Led technical-functional validation of complex checkout
+              modules, contributing to a 24% reduction in shopping cart
+              abandonment and 20% reduction in post-sprint rework.
+            </li>
+
+            <li>
+              <strong>Client & Stakeholder Management:</strong>
+              Managed direct communication with international clients,
+              conducting product demonstrations and technical walkthroughs
+              to align solutions with business requirements.
+            </li>
+
+            <li>
+              <strong>Data-driven Decision Support:</strong>
+              Developed interactive dashboards and data-driven reports
+              to support stakeholder visibility and decision-making.
+            </li>
+
+          </ul>
+
+          <!-- HERBALIFE PROJECT -->
+          <div class="case-study">
+
+            <div class="case-study-top">
+
+              <div>
+                <div class="case-study-label">Featured Project · E-commerce Digital Transformation</div>
+                <h3>Herbalife International — Global E-commerce Transformation</h3>
+              </div>
+
+              <div class="case-study-date">August 2022 – March 2023</div>
+
+            </div>
+
+            <p>
+              Worked as a Functional Consultant with Product Owners
+              to translate business requirements into clear,
+              testable user stories and support Engineering through
+              functional clarification and validation as part of
+              Herbalife's global digital transformation initiative.
+            </p>
+
+            <div class="project-tags">
+              <span>Enterprise E-commerce</span>
+              <span>Digital Transformation</span>
+              <span>Product Requirements</span>
+              <span>Azure DevOps</span>
+              <span>Agile Delivery</span>
+              <span>Functional Testing</span>
+            </div>
+
+            <div class="case-study-grid">
+
+              <div class="case-study-step">
+                <span>01 · DISCOVER</span>
+                <h4>Understand business requirements</h4>
+                <p>
+                  Discussed requirements with Product Owners,
+                  clarified business workflows and identified
+                  functional gaps before development.
+                </p>
+              </div>
+
+              <div class="case-study-step">
+                <span>02 · DEFINE</span>
+                <h4>Translate into product stories</h4>
+                <p>
+                  Refined requirements into user stories,
+                  defined acceptance criteria and documented
+                  stories in Azure DevOps for Product Owner sign-off.
+                </p>
+              </div>
+
+              <div class="case-study-step">
+                <span>03 · VALIDATE</span>
+                <h4>Align Engineering & validate delivery</h4>
+                <p>
+                  Clarified functional questions with developers
+                  and validated delivered functionality against
+                  approved requirements and expected behavior.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="case-study-note">
+              <strong>My contribution:</strong> Supported the functional
+              delivery loop from requirement discussions and refinement
+              through user stories, Engineering clarification and
+              functional validation. My role focused on individual
+              requirements and deliverables, not ownership of the
+              overall Herbalife transformation program.
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ADDITIONAL EXPERIENCE -->
+    <section class="section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-kicker">Career Timeline</div>
+          <h2>Additional Professional Experience</h2>
+          <p class="section-intro">
+            Other professional engagements included for completeness
+            of my career history.
+          </p>
+        </div>
+
+        <div class="additional-experience">
+
+          <div class="additional-item">
+            <h3>GAIN (This Is Gain Pvt. Ltd.)</h3>
+            <div class="additional-role">Associate Product Manager</div>
+            <div class="additional-date">October 2026 – December 2026 · Full-time · Hybrid</div>
+            <p>
+              Contributed to Lupine, an AI-powered CRO and experimentation
+              platform, working on product testing, funnel analysis,
+              experimentation, product analytics and user onboarding.
+            </p>
+          </div>
+
+          <div class="additional-item">
+            <h3>Product Growth School</h3>
+            <div class="additional-role">Mentor Head · Freelance</div>
+            <div class="additional-date">August 2026 – Present</div>
+            <p>
+              Mentor aspiring and transitioning Product Managers through
+              an AI-first fellowship, supporting capstone product strategy,
+              product execution, mock interviews and career readiness.
+            </p>
+          </div>
+
+          <div class="additional-item">
+            <h3>Just Amazin Pvt. Ltd.</h3>
+            <div class="additional-role">Product Management Intern</div>
+            <div class="additional-date">March 2019 – June 2019 · Full-time · On-site</div>
+            <p>
+              Conducted competitive analysis and user research across
+              three consumer cohorts to identify market gaps and define
+              requirements for two new vegan product lines. Co-led
+              Amazon go-to-market execution, contributing to a 20%
+              increase in product page views within 30 days of launch.
+            </p>
+          </div>
+
+          <div class="additional-item">
+            <h3>Accenture Pvt. Ltd.</h3>
+            <div class="additional-role">Application Software Engineer</div>
+            <div class="additional-date">November 2018 – February 2019 · Full-time · On-site</div>
+            <p>
+              Completed foundational training in software development
+              lifecycle and database management, and applied automation
+              testing methodologies to support reliable enterprise
+              software execution.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-kicker">Academic Background</div>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-grid">
+
+          <div class="education-card">
+            <h3>Indian Institute of Technology, Bombay</h3>
+            <p>Master of Technology · Biomedical Engineering</p>
+            <p>June 2019 – June 2021</p>
+            <span class="grade">CPI: 9.42 / 10</span>
+          </div>
+
+          <div class="education-card">
+            <h3>B. V. Bhoomaraddi College of Engineering & Technology</h3>
+            <p>Bachelor of Engineering · Biotechnology</p>
+            <p>2014 – 2018</p>
+            <span class="grade">CPI: 9.42 / 10 · Silver Medalist</span>
+          </div>
+
+        </div>
+
+        <h3 class="subheading">Certifications</h3>
+
+        <div class="cert-list">
+          <span>IBM – AI Product Manager</span>
+          <span>Agile with Atlassian Jira</span>
+          <span>Google Business Intelligence Professional Certificate</span>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Manisha Byakodi</span>
+      <span>Professional Experience · Enterprise AI · Product Management</span>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+Implementation note: The Back to Portfolio link currently points to index.html. If your main portfolio file uses a different filename or folder path, update that link in the two places it appears.
+
+
+
+
+
