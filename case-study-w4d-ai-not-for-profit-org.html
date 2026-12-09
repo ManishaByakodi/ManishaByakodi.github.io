@@ -1,0 +1,2661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Not-for-Profit Organization Hotline AI Strategy | Healthcare AI Strategist Case Study</title>
+
+  <meta
+    name="description"
+    content="Healthcare AI Strategist portfolio case study: AI-assisted crisis intervention workflow for Not-for-Profit Organization (Govt. funded), integrating WhatsApp4Dynamics, Dynamics 365 CRM and InoWiz AI."
+  />
+
+  <style>
+    :root {
+      --navy: #10233f;
+      --navy-2: #17375e;
+      --blue: #2878b8;
+      --cyan: #55a9c9;
+      --teal: #16877c;
+      --green: #3e9b68;
+      --amber: #d79528;
+      --red: #c95757;
+      --grey: #667085;
+
+      --ink: #172033;
+      --muted: #667085;
+      --light: #f5f8fb;
+      --lighter: #fafcfe;
+      --border: #dfe6ee;
+      --white: #ffffff;
+
+      --shadow:
+        0 10px 30px rgba(16, 35, 63, 0.08);
+
+      --radius: 16px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      color: var(--ink);
+      background: var(--lighter);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(100% - 40px, var(--max));
+      margin: 0 auto;
+    }
+
+    /* ------------------------------
+       HERO
+    ------------------------------ */
+
+    .hero {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(85,169,201,.20), transparent 30%),
+        linear-gradient(135deg, #0d203a 0%, #17375e 55%, #145e69 100%);
+      color: white;
+      padding: 76px 0 70px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      color: #dcecf7;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 900px;
+      margin: 18px 0 18px;
+      font-size: clamp(36px, 5vw, 62px);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+
+    .hero .subtitle {
+      max-width: 850px;
+      font-size: 20px;
+      color: #dce8f3;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .hero-pill {
+      padding: 9px 13px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.14);
+      color: #eef7fc;
+      font-size: 13px;
+    }
+
+    /* ------------------------------
+       RECRUITER 30 SEC
+    ------------------------------ */
+
+    .recruiter-wrap {
+      margin-top: -38px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .recruiter-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px 30px;
+    }
+
+    .recruiter-card h2 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 21px;
+    }
+
+    .recruiter-card p {
+      margin: 0;
+      color: #344054;
+      font-size: 15px;
+    }
+
+    .recruiter-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .mini-stat {
+      padding: 16px;
+      background: var(--light);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .mini-stat strong {
+      display: block;
+      color: var(--navy);
+      font-size: 22px;
+    }
+
+    .mini-stat span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* ------------------------------
+       GENERAL
+    ------------------------------ */
+
+    section {
+      padding: 70px 0;
+    }
+
+    .section-label {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 9px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 3vw, 38px);
+      letter-spacing: -.025em;
+      margin: 0 0 14px;
+      line-height: 1.2;
+    }
+
+    h3 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .section-intro {
+      max-width: 820px;
+      color: var(--muted);
+      margin-bottom: 34px;
+    }
+
+    /* ------------------------------
+       CLIENT
+    ------------------------------ */
+
+    .client-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 5px 20px rgba(16,35,63,.045);
+    }
+
+    .client-highlight {
+      border-left: 4px solid var(--teal);
+    }
+
+    .mission {
+      font-size: 18px;
+      color: #344054;
+    }
+
+    .channel-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .channel {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      padding: 15px;
+      background: var(--light);
+      border-radius: 12px;
+    }
+
+    .channel-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: #e5f3f1;
+      color: var(--teal);
+      font-weight: 800;
+      flex: 0 0 auto;
+    }
+
+    .channel strong {
+      display: block;
+      color: var(--navy);
+    }
+
+    .channel span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .funding-note {
+      margin-top: 18px;
+      padding: 13px 15px;
+      background: #f7f9fc;
+      border: 1px dashed #b9c5d3;
+      border-radius: 10px;
+      color: #536071;
+      font-size: 13px;
+    }
+
+    /* ------------------------------
+       BUSINESS PROBLEM
+    ------------------------------ */
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .problem {
+      padding: 25px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .problem-number {
+      color: var(--blue);
+      font-weight: 900;
+      font-size: 14px;
+    }
+
+    .problem h3 {
+      margin: 9px 0;
+      font-size: 19px;
+    }
+
+    .problem p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ------------------------------
+       ARCHITECTURE
+    ------------------------------ */
+
+    .architecture-section {
+      background: #f1f5f9;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .architecture {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: var(--shadow);
+      overflow-x: auto;
+    }
+
+    .architecture svg {
+      display: block;
+      width: 100%;
+      min-width: 900px;
+      height: auto;
+    }
+
+    .arch-caption {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ------------------------------
+       STRATEGY
+    ------------------------------ */
+
+    .strategy-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .strategy-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px;
+    }
+
+    .strategy-card .tag {
+      display: inline-block;
+      padding: 5px 9px;
+      border-radius: 6px;
+      background: #e9f3fa;
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      margin-bottom: 13px;
+    }
+
+    .strategy-card ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+
+    .strategy-card li {
+      margin: 8px 0;
+      color: #475467;
+      font-size: 14px;
+    }
+
+    /* ------------------------------
+       PROMPT LIBRARY
+    ------------------------------ */
+
+    .prompt-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .prompt {
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 10px;
+      font-size: 13px;
+      color: #344054;
+    }
+
+    .prompt strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    /* ------------------------------
+       TRAFFIC LIGHT
+    ------------------------------ */
+
+    .risk-flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .risk {
+      padding: 20px;
+      border-radius: 14px;
+      color: white;
+      min-height: 125px;
+    }
+
+    .risk.grey { background: #667085; }
+    .risk.green { background: #3e9b68; }
+    .risk.amber { background: #c58a25; }
+    .risk.red { background: #c95757; }
+
+    .risk strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 7px;
+    }
+
+    .risk span {
+      font-size: 12px;
+      opacity: .92;
+    }
+
+    .logic-box {
+      background: #0e243e;
+      color: #eaf2f8;
+      border-radius: 15px;
+      padding: 23px;
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.8;
+      overflow-x: auto;
+    }
+
+    /* ------------------------------
+       AI AUDIT
+    ------------------------------ */
+
+    .audit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .audit-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .audit-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 15px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .audit-row strong {
+      color: var(--navy);
+    }
+
+    .audit-row span {
+      color: var(--muted);
+    }
+
+    /* ------------------------------
+       OUTCOMES
+    ------------------------------ */
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+    }
+
+    .metric {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 21px 16px;
+    }
+
+    .metric-value {
+      font-size: 29px;
+      line-height: 1;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .metric-label {
+      margin-top: 9px;
+      color: #475467;
+      font-size: 12px;
+    }
+
+    .outcome-note {
+      margin-top: 18px;
+      padding: 15px 17px;
+      border-radius: 10px;
+      background: #fff8eb;
+      border: 1px solid #f0d69f;
+      color: #72531e;
+      font-size: 12px;
+    }
+
+    /* ------------------------------
+       ROLE
+    ------------------------------ */
+
+    .role-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .role-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px;
+    }
+
+    .role-card ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .role-card li {
+      margin: 10px 0;
+      color: #475467;
+      font-size: 14px;
+    }
+
+    /* ------------------------------
+       SOURCES
+    ------------------------------ */
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .source-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: white;
+      font-size: 13px;
+    }
+
+    .source-item span {
+      color: var(--muted);
+    }
+
+    .source-item a {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* ------------------------------
+       FOOTER
+    ------------------------------ */
+
+    footer {
+      background: #0d203a;
+      color: #cbd8e6;
+      padding: 38px 0;
+      font-size: 12px;
+    }
+
+    footer strong {
+      color: white;
+    }
+
+    /* ------------------------------
+       PRINT / PORTFOLIO PAGES
+    ------------------------------ */
+
+    .page-break {
+      break-before: page;
+    }
+
+    @media print {
+
+      body {
+        background: white;
+      }
+
+      .hero {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .card,
+      .architecture,
+      .strategy-card,
+      .problem,
+      .metric,
+      .role-card {
+        box-shadow: none;
+      }
+
+      section {
+        padding: 45px 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .page-break {
+        break-before: page;
+      }
+    }
+
+    /* ------------------------------
+       RESPONSIVE
+    ------------------------------ */
+
+    @media (max-width: 900px) {
+
+      .recruiter-grid,
+      .metrics {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .client-grid,
+      .strategy-grid,
+      .audit-grid,
+      .role-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .problem-grid,
+      .prompt-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .risk-flow {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .container {
+        width: min(100% - 24px, var(--max));
+      }
+
+      .hero {
+        padding: 52px 0;
+      }
+
+      .recruiter-wrap {
+        margin-top: -25px;
+      }
+
+      .recruiter-grid,
+      .problem-grid,
+      .prompt-grid,
+      .metrics,
+      .risk-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .source-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HERO
+  ============================================================= -->
+
+  <header class="hero">
+    <div class="container">
+
+      <div class="eyebrow">
+        Healthcare AI Strategy • Crisis Intervention • Dynamics 365
+      </div>
+
+      <h1>
+        Scaling Human-Centred Crisis Care with AI
+      </h1>
+
+      <p class="subtitle">
+        AI strategy and product design for Not-for-Profit Organization (Govt. funded):
+        embedding responsible AI assistance, risk intelligence, auditability
+        and operational scalability into a 24/7 WhatsApp crisis-support
+        workflow.
+      </p>
+
+      <div class="hero-meta">
+        <div class="hero-pill">Client: Not-for-Profit Organization (Has Hotline for Mental Health)</div>
+        <div class="hero-pill">Platform: Microsoft Dynamics 365</div>
+        <div class="hero-pill">Communication Channel: WhatsApp</div>
+        <div class="hero-pill">AI: InoWiz AI / LLM endpoints</div>
+        <div class="hero-pill">Role: AI Strategist / Product Strategy</div>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       RECRUITER 30-SECOND READ
+  ============================================================= -->
+
+  <div class="container recruiter-wrap">
+
+    <div class="recruiter-card">
+
+      <h2>
+        Recruiter 30-Second Read
+      </h2>
+
+      <p>
+        I approached this as a <strong>high-stakes healthcare AI transformation
+        problem</strong>, not simply an AI chatbot implementation. The objective
+        was to augment trained crisis responders inside their existing
+        Dynamics 365 workflow while keeping the human responder firmly in
+        control. I translated Organization's conversational methodology into configurable
+        AI prompts, designed a monotonic risk-escalation model, defined
+        human-feedback and audit mechanisms, and embedded the experience into
+        the WhatsApp4Dynamics environment. The result was a strategy spanning
+        <strong>clinical safety, AI product design, workflow integration,
+        governance, analytics and operational scalability.</strong>
+      </p>
+
+      <div class="recruiter-grid">
+
+        <div class="mini-stat">
+          <strong>50%</strong>
+          <span>Reported reduction in documentation time</span>
+        </div>
+
+        <div class="mini-stat">
+          <strong>35%</strong>
+          <span>Reported reduction in time-to-first-response</span>
+        </div>
+
+        <div class="mini-stat">
+          <strong>1.6×</strong>
+          <span>Reported surge-handling capacity</span>
+        </div>
+
+        <div class="mini-stat">
+          <strong>&gt;75%</strong>
+          <span>Reported AI copilot adoption</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ============================================================
+       PAGE 1 — CLIENT + BUSINESS PROBLEM
+  ============================================================= -->
+
+  <main>
+
+    <section>
+      <div class="container">
+
+        <div class="section-label">01 — Client Context</div>
+
+        <h2>Not-for-Profit: Hotline for Emotional Support</h2>
+
+        <p class="section-intro">
+          It is a Not-for-Profit Organization (Govt. funded project) for suicide prevention providing
+          crisis intervention, emotional support and suicide-related
+          postvention services. Its public service information describes a
+          24-hour Hotline and service delivered through
+          WhatsApp.
+        </p>
+
+        <div class="client-grid">
+
+          <div class="card client-highlight">
+
+            <h3>Organizational Context &amp; Core Channels</h3>
+
+            <p class="mission">
+              <strong>Primary mission:</strong>
+              Crisis intervention, suicide prevention and postvention support
+              across the asian country.
+            </p>
+
+            <div class="channel-list">
+
+              <div class="channel">
+                <div class="channel-icon">01</div>
+                <div>
+                  <strong>24-Hour Hotline</strong>
+                  <span>
+                    Voice-based emotional support handled by trained volunteers.
+                  </span>
+                </div>
+              </div>
+
+              <div class="channel">
+                <div class="channel-icon">02</div>
+                <div>
+                  <strong>24-Hour Care Support</strong>
+                  <span>
+                    Crisis text support through WhatsApp, handled by trained
+                    volunteers.
+                  </span>
+                </div>
+              </div>
+
+              <div class="channel">
+                <div class="channel-icon">03</div>
+                <div>
+                  <strong>Specialist Services</strong>
+                  <span>
+                    Suicide crisis and suicide-loss counselling, follow-up
+                    support and other specialist interventions.
+                  </span>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="funding-note">
+              <strong>Project context:</strong>
+              The project is presented in this portfolio as a
+              <strong>Government funded project</strong>,
+              based on the project information supplied for this case study.
+              Funding attribution should be validated against the applicable
+              project/grant documentation before external publication.
+            </div>
+
+          </div>
+
+
+          <div class="card">
+
+            <h3>Why WhatsApp + CRM mattered</h3>
+
+            <p>
+              The Hotline is a high-stakes communication channel. Bringing the
+              WhatsApp conversation into Dynamics 365 creates a single operating
+              environment in which responders can access the conversation,
+              CRM context, session history and AI assistance without moving
+              between disconnected tools.
+            </p>
+
+            <p>
+              This is strategically important because the AI should not become
+              another destination for the responder. It should become an
+              <strong>embedded decision-support layer around the existing
+              human workflow.</strong>
+            </p>
+
+            <p>
+              Inogic's WhatsApp4Dynamics product is designed to bring WhatsApp
+              Business communication into Dynamics 365 CRM. Its current product
+              material also describes integrated InoWiz AI functionality such
+              as smart replies, summaries and contextual assistance.
+            </p>
+
+            <p>
+             
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <section>
+      <div class="container">
+
+        <div class="section-label">02 — Business Problem</div>
+
+        <h2>From a Messaging Channel to an AI-Assisted Care Workflow</h2>
+
+        <p class="section-intro">
+          The challenge was not simply "how do we add AI?" It was:
+          <strong>
+            how can AI increase responder capacity and consistency without
+            allowing automation to replace human crisis intervention?
+          </strong>
+        </p>
+
+        <div class="problem-grid">
+
+          <div class="problem">
+            <div class="problem-number">01</div>
+            <h3>Responder Cognitive Load</h3>
+            <p>
+              Volunteers need to read a rapidly evolving conversation,
+              understand context, formulate a response and maintain emotional
+              presence simultaneously.
+            </p>
+          </div>
+
+          <div class="problem">
+            <div class="problem-number">02</div>
+            <h3>Documentation Friction</h3>
+            <p>
+              Post-session summaries and reports consume responder time that
+              could otherwise be spent supporting people in distress.
+            </p>
+          </div>
+
+          <div class="problem">
+            <div class="problem-number">03</div>
+            <h3>Risk Visibility</h3>
+            <p>
+              Risk signals may evolve during a conversation, requiring a
+              mechanism that continuously surfaces escalation without silently
+              downgrading an established higher-risk state.
+            </p>
+          </div>
+
+          <div class="problem">
+            <div class="problem-number">04</div>
+            <h3>Consistency of Assistance</h3>
+            <p>
+              AI suggestions need to reflect Organization's established conversational
+              framework rather than producing generic customer-service copy.
+            </p>
+          </div>
+
+          <div class="problem">
+            <div class="problem-number">05</div>
+            <h3>Auditability</h3>
+            <p>
+              Every AI recommendation needs traceability: what was requested,
+              what was returned, when it happened and whether the responder
+              accepted or rejected it.
+            </p>
+          </div>
+
+          <div class="problem">
+            <div class="problem-number">06</div>
+            <h3>Operational Scalability</h3>
+            <p>
+              The organisation needs to absorb demand spikes without assuming
+              that increasing service volume must always mean proportionally
+              increasing staffing.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         ARCHITECTURE — VISUAL PAGE
+    ============================================================= -->
+
+    <section class="architecture-section page-break">
+
+      <div class="container">
+
+        <div class="section-label">03 — Solution Architecture</div>
+
+        <h2>Human-in-the-Loop AI Architecture</h2>
+
+        <p class="section-intro">
+          The architecture deliberately separates the
+          <strong>care conversation</strong> from the
+          <strong>AI assistance layer</strong>. AI produces recommendations,
+          summaries and risk signals; the trained human responder remains
+          responsible for the conversation and final response.
+        </p>
+
+        <div class="architecture">
+
+          <svg
+            viewBox="0 0 1120 610"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Organization AI-assisted Hotline architecture"
+          >
+
+            <!-- Background -->
+            <rect
+              x="0"
+              y="0"
+              width="1120"
+              height="610"
+              rx="18"
+              fill="#f8fafc"
+            />
+
+            <!-- TITLE -->
+            <text
+              x="560"
+              y="35"
+              text-anchor="middle"
+              font-size="18"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Organization Hotline — AI-Assisted Crisis Response Architecture
+            </text>
+
+            <!-- CLIENT -->
+            <rect
+              x="35"
+              y="90"
+              width="205"
+              height="110"
+              rx="14"
+              fill="#e8f3f8"
+              stroke="#55a9c9"
+              stroke-width="2"
+            />
+
+            <text
+              x="137"
+              y="121"
+              text-anchor="middle"
+              font-size="15"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Person in Distress
+            </text>
+
+            <text
+              x="137"
+              y="148"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              WhatsApp
+            </text>
+
+            <text
+              x="137"
+              y="170"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Hotline
+            </text>
+
+            <!-- ARROW 1 -->
+            <line
+              x1="240"
+              y1="145"
+              x2="310"
+              y2="145"
+              stroke="#7b8794"
+              stroke-width="3"
+            />
+            <polygon
+              points="310,145 299,139 299,151"
+              fill="#7b8794"
+            />
+
+            <!-- WHATSAPP4DYNAMICS -->
+            <rect
+              x="310"
+              y="80"
+              width="240"
+              height="130"
+              rx="14"
+              fill="#ffffff"
+              stroke="#2878b8"
+              stroke-width="2"
+            />
+
+            <text
+              x="430"
+              y="112"
+              text-anchor="middle"
+              font-size="15"
+              font-weight="700"
+              fill="#10233f"
+            >
+              WhatsApp4Dynamics
+            </text>
+
+            <text
+              x="430"
+              y="138"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              WhatsApp ↔ Dynamics 365
+            </text>
+
+            <text
+              x="430"
+              y="160"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Chat Sessions
+            </text>
+
+            <text
+              x="430"
+              y="182"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              CRM Context + History
+            </text>
+
+            <!-- DYNAMICS -->
+            <rect
+              x="620"
+              y="80"
+              width="240"
+              height="130"
+              rx="14"
+              fill="#ffffff"
+              stroke="#17375e"
+              stroke-width="2"
+            />
+
+            <text
+              x="740"
+              y="112"
+              text-anchor="middle"
+              font-size="15"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Dynamics 365 CRM
+            </text>
+
+            <text
+              x="740"
+              y="138"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Active Chat
+            </text>
+
+            <text
+              x="740"
+              y="160"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Agent / Volunteer
+            </text>
+
+            <text
+              x="740"
+              y="182"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Client + Chat Record
+            </text>
+
+            <!-- HUMAN -->
+            <rect
+              x="900"
+              y="80"
+              width="185"
+              height="130"
+              rx="14"
+              fill="#eaf5ee"
+              stroke="#3e9b68"
+              stroke-width="2"
+            />
+
+            <text
+              x="992"
+              y="112"
+              text-anchor="middle"
+              font-size="15"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Human Responder
+            </text>
+
+            <text
+              x="992"
+              y="138"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Reviews AI output
+            </text>
+
+            <text
+              x="992"
+              y="160"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Edits / accepts
+            </text>
+
+            <text
+              x="992"
+              y="182"
+              text-anchor="middle"
+              font-size="12"
+              fill="#475467"
+            >
+              Sends final response
+            </text>
+
+            <!-- AI LAYER -->
+            <rect
+              x="270"
+              y="300"
+              width="580"
+              height="215"
+              rx="18"
+              fill="#edf5fb"
+              stroke="#2878b8"
+              stroke-width="2"
+            />
+
+            <text
+              x="560"
+              y="330"
+              text-anchor="middle"
+              font-size="16"
+              font-weight="700"
+              fill="#10233f"
+            >
+              InoWiz AI / Integrated AI Model Endpoints
+            </text>
+
+            <!-- AI BOXES -->
+
+            <rect
+              x="295"
+              y="355"
+              width="155"
+              height="65"
+              rx="10"
+              fill="#ffffff"
+              stroke="#d1dbe5"
+            />
+
+            <text
+              x="372"
+              y="382"
+              text-anchor="middle"
+              font-size="12"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Response Copilot
+            </text>
+
+            <text
+              x="372"
+              y="402"
+              text-anchor="middle"
+              font-size="10"
+              fill="#667085"
+            >
+              Prompt Library
+            </text>
+
+
+            <rect
+              x="472"
+              y="355"
+              width="155"
+              height="65"
+              rx="10"
+              fill="#ffffff"
+              stroke="#d1dbe5"
+            />
+
+            <text
+              x="549"
+              y="382"
+              text-anchor="middle"
+              font-size="12"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Risk Assessment
+            </text>
+
+            <text
+              x="549"
+              y="402"
+              text-anchor="middle"
+              font-size="10"
+              fill="#667085"
+            >
+              Traffic Light
+            </text>
+
+
+            <rect
+              x="649"
+              y="355"
+              width="175"
+              height="65"
+              rx="10"
+              fill="#ffffff"
+              stroke="#d1dbe5"
+            />
+
+            <text
+              x="736"
+              y="382"
+              text-anchor="middle"
+              font-size="12"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Summarization
+            </text>
+
+            <text
+              x="736"
+              y="402"
+              text-anchor="middle"
+              font-size="10"
+              fill="#667085"
+            >
+              Reports + Handoffs
+            </text>
+
+
+            <!-- AUDIT -->
+            <rect
+              x="350"
+              y="445"
+              width="420"
+              height="48"
+              rx="10"
+              fill="#10233f"
+            />
+
+            <text
+              x="560"
+              y="474"
+              text-anchor="middle"
+              font-size="12"
+              font-weight="700"
+              fill="#ffffff"
+            >
+              Prompt → Response → Timestamp → Feedback → Audit Trail
+            </text>
+
+
+            <!-- ARROWS DOWN -->
+            <line
+              x1="430"
+              y1="210"
+              x2="430"
+              y2="300"
+              stroke="#2878b8"
+              stroke-width="3"
+            />
+
+            <polygon
+              points="430,300 423,288 437,288"
+              fill="#2878b8"
+            />
+
+            <line
+              x1="740"
+              y1="210"
+              x2="740"
+              y2="300"
+              stroke="#2878b8"
+              stroke-width="3"
+            />
+
+            <polygon
+              points="740,300 733,288 747,288"
+              fill="#2878b8"
+            />
+
+            <!-- AI TO HUMAN -->
+            <line
+              x1="850"
+              y1="410"
+              x2="990"
+              y2="210"
+              stroke="#3e9b68"
+              stroke-width="3"
+            />
+
+            <polygon
+              points="990,210 976,217 986,225"
+              fill="#3e9b68"
+            />
+
+            <!-- SAFETY -->
+            <rect
+              x="50"
+              y="300"
+              width="165"
+              height="215"
+              rx="15"
+              fill="#fff8eb"
+              stroke="#e5c87c"
+              stroke-width="2"
+            />
+
+            <text
+              x="132"
+              y="330"
+              text-anchor="middle"
+              font-size="14"
+              font-weight="700"
+              fill="#72531e"
+            >
+              Safety Guardrails
+            </text>
+
+            <text
+              x="132"
+              y="365"
+              text-anchor="middle"
+              font-size="11"
+              fill="#72531e"
+            >
+              Human-in-the-loop
+            </text>
+
+            <text
+              x="132"
+              y="390"
+              text-anchor="middle"
+              font-size="11"
+              fill="#72531e"
+            >
+              No autonomous counselling
+            </text>
+
+            <text
+              x="132"
+              y="415"
+              text-anchor="middle"
+              font-size="11"
+              fill="#72531e"
+            >
+              Monotonic risk escalation
+            </text>
+
+            <text
+              x="132"
+              y="440"
+              text-anchor="middle"
+              font-size="11"
+              fill="#72531e"
+            >
+              Feedback telemetry
+            </text>
+
+            <text
+              x="132"
+              y="465"
+              text-anchor="middle"
+              font-size="11"
+              fill="#72531e"
+            >
+              Full AI audit history
+            </text>
+
+            <!-- SAFETY CONNECTION -->
+            <line
+              x1="215"
+              y1="410"
+              x2="270"
+              y2="410"
+              stroke="#d79528"
+              stroke-width="3"
+            />
+
+            <polygon
+              points="270,410 258,403 258,417"
+              fill="#d79528"
+            />
+
+          </svg>
+
+          <p class="arch-caption">
+            Strategic design principle:
+            <strong>AI recommends; trained humans decide and communicate.</strong>
+            The AI layer is an operational amplifier rather than an autonomous
+            crisis counsellor.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         PAGE 2 — STRATEGIC DECISIONS
+    ============================================================= -->
+
+    <section class="page-break">
+
+      <div class="container">
+
+        <div class="section-label">04 — Strategic Decisions</div>
+
+        <h2>Designing AI for a High-Stakes Healthcare Environment</h2>
+
+        <div class="strategy-grid">
+
+          <div class="strategy-card">
+
+            <span class="tag">Decision 01</span>
+
+            <h3>Human-in-the-Loop by Design</h3>
+
+            <ul>
+              <li>
+                AI never acts as an unsupervised counsellor.
+              </li>
+              <li>
+                AI-generated text is presented as a suggestion to the responder.
+              </li>
+              <li>
+                The responder can review, edit, reject or use the suggestion.
+              </li>
+              <li>
+                The final outbound message remains a human decision.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="strategy-card">
+
+            <span class="tag">Decision 02</span>
+
+            <h3>Clinical Framework → Prompt Architecture</h3>
+
+            <ul>
+              <li>
+                Organization's PADI conversational framework becomes an explicit AI
+                prompt pattern.
+              </li>
+              <li>
+                The AI is therefore constrained by the organisation's workflow
+                rather than relying on generic conversational behaviour.
+              </li>
+              <li>
+                Prompt requests are exposed through a configurable library.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="strategy-card">
+
+            <span class="tag">Decision 03</span>
+
+            <h3>Monotonic Risk Escalation</h3>
+
+            <ul>
+              <li>
+                Risk is represented through Grey → Green → Amber → Red.
+              </li>
+              <li>
+                Once a higher risk state is established, a lower subsequent
+                model output cannot silently downgrade the saved state.
+              </li>
+              <li>
+                High/Red stops the one-minute polling cycle and locks the final
+                state into the CRM record.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="strategy-card">
+
+            <span class="tag">Decision 04</span>
+
+            <h3>Auditability as a Product Feature</h3>
+
+            <ul>
+              <li>
+                Every AI request is associated with the active chat.
+              </li>
+              <li>
+                Prompt timestamp and response timestamp are captured.
+              </li>
+              <li>
+                AI response is retained.
+              </li>
+              <li>
+                Responder feedback is captured as Thumbs Up / Down / NIL.
+              </li>
+              <li>
+                AI history can be exported for review and governance.
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         PROMPT LIBRARY
+    ============================================================= -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-label">05 — AI Product Experience</div>
+
+        <h2>Configurable AI Prompt Library</h2>
+
+        <p class="section-intro">
+          Rather than exposing responders to a blank AI interface, the solution
+          uses task-specific prompts that correspond to real operational
+          activities during and after a Hotline session.
+        </p>
+
+        <div class="prompt-grid">
+
+          <div class="prompt">
+            <strong>Propose response</strong>
+            Generate a context-aware draft.
+          </div>
+
+          <div class="prompt">
+            <strong>Propose response — PADI</strong>
+            Structure the response using the PADI framework.
+          </div>
+
+          <div class="prompt">
+            <strong>Problem identification</strong>
+            Identify the core issue expressed in the conversation.
+          </div>
+
+          <div class="prompt">
+            <strong>Attempted solutions</strong>
+            Surface approaches already attempted by the person.
+          </div>
+
+          <div class="prompt">
+            <strong>Desired outcome</strong>
+            Identify the person's stated or implied desired outcome.
+          </div>
+
+          <div class="prompt">
+            <strong>Interventions</strong>
+            Support the responder's review of intervention options.
+          </div>
+
+          <div class="prompt">
+            <strong>Wrap-up response</strong>
+            Generate a conversation-closing suggestion.
+          </div>
+
+          <div class="prompt">
+            <strong>Concerned third party</strong>
+            Generate a response for a C3P scenario.
+          </div>
+
+          <div class="prompt">
+            <strong>Multiple directions</strong>
+            Provide several response directions for responder consideration.
+          </div>
+
+          <div class="prompt">
+            <strong>Conversation summary</strong>
+            Condense the active chat.
+          </div>
+
+          <div class="prompt">
+            <strong>Report summary</strong>
+            Transform the conversation into a structured report.
+          </div>
+
+          <div class="prompt">
+            <strong>Direct AI assistant</strong>
+            Free-text interaction for authorised staff.
+          </div>
+
+        </div>
+
+        <div class="card" style="margin-top:20px;">
+          <strong>Product principle:</strong>
+          The prompt library is configurable so that Organization can add new prompt
+          types and associated API requests without redesigning the overall
+          responder experience.
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         TRAFFIC LIGHT
+    ============================================================= -->
+
+    <section class="architecture-section">
+
+      <div class="container">
+
+        <div class="section-label">06 — AI Risk Intelligence</div>
+
+        <h2>Traffic-Light Risk Assessment</h2>
+
+        <p class="section-intro">
+          The risk model is designed around a conservative escalation principle:
+          <strong>new lower-risk model outputs cannot overwrite a previously
+          established higher-risk state.</strong>
+        </p>
+
+        <div class="risk-flow">
+
+          <div class="risk grey">
+            <strong>Grey</strong>
+            <span>No risk / unavailable initial state</span>
+          </div>
+
+          <div class="risk green">
+            <strong>Green</strong>
+            <span>Low risk</span>
+          </div>
+
+          <div class="risk amber">
+            <strong>Amber</strong>
+            <span>Medium risk</span>
+          </div>
+
+          <div class="risk red">
+            <strong>Red</strong>
+            <span>High risk — final lock</span>
+          </div>
+
+        </div>
+
+        <div class="logic-box">
+
+          CHAT STARTS
+          <br />
+          ↓
+          <br />
+          Trigger AI risk assessment every 1 minute
+          <br />
+          ↓
+          <br />
+          Store first returned FieldTL value
+          <br />
+          ↓
+          <br />
+          IF latest risk > saved risk
+          <br />
+          &nbsp;&nbsp;→ replace saved value
+          <br />
+          &nbsp;&nbsp;→ save timestamp
+          <br />
+          &nbsp;&nbsp;→ update UI
+          <br />
+          <br />
+          ELSE
+          <br />
+          &nbsp;&nbsp;→ ignore lower/equal value
+          <br />
+          <br />
+          IF risk = HIGH / RED
+          <br />
+          &nbsp;&nbsp;→ stop 1-minute polling
+          <br />
+          &nbsp;&nbsp;→ persist final state in CRM
+          <br />
+          <br />
+          ELSE
+          <br />
+          &nbsp;&nbsp;→ continue until chat ends
+          <br />
+          &nbsp;&nbsp;→ persist latest state in CRM
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         AI AUDIT TRAIL
+    ============================================================= -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-label">07 — Governance &amp; Auditability</div>
+
+        <h2>Every AI Suggestion Becomes Traceable Data</h2>
+
+        <div class="audit-grid">
+
+          <div class="card">
+
+            <h3>AI Request Record</h3>
+
+            <div class="audit-list">
+
+              <div class="audit-row">
+                <strong>Prompt sent</strong>
+                <span>Date/time timestamp</span>
+              </div>
+
+              <div class="audit-row">
+                <strong>Response received</strong>
+                <span>Date/time timestamp</span>
+              </div>
+
+              <div class="audit-row">
+                <strong>AI response</strong>
+                <span>Free-text response from model API</span>
+              </div>
+
+              <div class="audit-row">
+                <strong>Feedback</strong>
+                <span>Thumbs Up / Thumbs Down / NIL</span>
+              </div>
+
+              <div class="audit-row">
+                <strong>Chat linkage</strong>
+                <span>Associated with the specific CRM chat record</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="card">
+
+            <h3>Why this matters in Healthcare AI</h3>
+
+            <p>
+              In a high-stakes environment, model performance cannot be
+              evaluated solely through a generic accuracy score.
+            </p>
+
+            <p>
+              The product therefore creates an operational telemetry loop:
+              <strong>
+                prompt → model output → responder decision → feedback →
+                historical audit.
+              </strong>
+            </p>
+
+            <p>
+              Supervisors can review how AI suggestions were used, while
+              product and AI teams can use the feedback data to identify
+              patterns for future prompt, model and workflow improvement.
+            </p>
+
+            <p>
+              AI responses are preserved as a stack so responders can review
+              previous suggestions within the context of the active
+              conversation.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         TRANSCRIPT MANAGEMENT
+    ============================================================= -->
+
+    <section class="architecture-section">
+
+      <div class="container">
+
+        <div class="section-label">08 — Data &amp; Operational Layer</div>
+
+        <h2>Transcript &amp; AI Evidence Management</h2>
+
+        <div class="strategy-grid">
+
+          <div class="strategy-card">
+
+            <span class="tag">Conversation Data</span>
+
+            <h3>CRM-linked transcripts</h3>
+
+            <ul>
+              <li>
+                WhatsApp conversations are linked to client and chat records.
+              </li>
+              <li>
+                Agent ID and timestamps are retained.
+              </li>
+              <li>
+                Chat history remains connected to the CRM workflow.
+              </li>
+            </ul>
+
+          </div>
+
+          <div class="strategy-card">
+
+            <span class="tag">Export &amp; Governance</span>
+
+            <h3>Bulk extraction</h3>
+
+            <ul>
+              <li>
+                Staff administrators can filter CRM records.
+              </li>
+              <li>
+                Transcripts can be exported in HTML, CSV and Excel formats.
+              </li>
+              <li>
+                AI responses can be bulk downloaded in JSON, CSV and TXT
+                formats.
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         PAGE 3 — BUSINESS OUTCOMES
+    ============================================================= -->
+
+    <section class="page-break">
+
+      <div class="container">
+
+        <div class="section-label">09 — Business Outcomes</div>
+
+        <h2>From AI Feature to Operational Impact</h2>
+
+        <p class="section-intro">
+          The following metrics are the <strong>project outcomes supplied for
+          this portfolio case study</strong>. They should be treated as
+          project-reported figures unless supported by an independently
+          auditable implementation report.
+        </p>
+
+        <div class="metrics">
+
+          <div class="metric">
+            <div class="metric-value">50%</div>
+            <div class="metric-label">
+              Reported reduction in documentation friction:
+              ~10 min → &lt;3 min per session.
+            </div>
+          </div>
+
+          <div class="metric">
+            <div class="metric-value">35%</div>
+            <div class="metric-label">
+              Reported reduction in time-to-first-response during peak periods.
+            </div>
+          </div>
+
+          <div class="metric">
+            <div class="metric-value">100%</div>
+            <div class="metric-label">
+              Reported real-time traffic-light coverage across incoming messages.
+            </div>
+          </div>
+
+          <div class="metric">
+            <div class="metric-value">1.6×</div>
+            <div class="metric-label">
+              Reported surge-absorptive capacity without emergency staffing
+              call-ins.
+            </div>
+          </div>
+
+          <div class="metric">
+            <div class="metric-value">&gt;75%</div>
+            <div class="metric-label">
+              Reported AI copilot adoption based on suggestions accepted or
+              lightly edited.
+            </div>
+          </div>
+
+        </div>
+
+        <div class="outcome-note">
+          <strong>Measurement note:</strong>
+          These business-outcome numbers are supplied project figures for the
+          portfolio narrative. For a recruiter-facing portfolio, label them
+          as "project-reported outcomes" unless you have permission to disclose
+          the underlying operational dataset or measurement methodology.
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         VALUE STORY
+    ============================================================= -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-label">10 — Strategic Value</div>
+
+        <h2>What the AI Strategist Actually Contributed</h2>
+
+        <div class="role-grid">
+
+          <div class="role-card">
+
+            <h3>Business Problem → AI Strategy</h3>
+
+            <ul>
+              <li>
+                Reframed AI from an isolated chatbot capability into an
+                operational support layer.
+              </li>
+              <li>
+                Connected AI initiatives to responder workload, response
+                latency, documentation effort and service scalability.
+              </li>
+              <li>
+                Defined success around operational and safety outcomes rather
+                than model novelty.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="role-card">
+
+            <h3>Clinical Method → AI Behaviour</h3>
+
+            <ul>
+              <li>
+                Translated Organization's PADI conversational methodology into
+                configurable prompt requests.
+              </li>
+              <li>
+                Designed AI interactions around actual responder workflows.
+              </li>
+              <li>
+                Avoided positioning generic LLM output as clinical advice.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="role-card">
+
+            <h3>Risk → Product Architecture</h3>
+
+            <ul>
+              <li>
+                Designed the monotonic escalation logic for traffic-light risk.
+              </li>
+              <li>
+                Prevented a lower subsequent model score from silently
+                overwriting a higher established risk state.
+              </li>
+              <li>
+                Defined the high-risk polling termination and CRM persistence
+                behaviour.
+              </li>
+            </ul>
+
+          </div>
+
+
+          <div class="role-card">
+
+            <h3>AI → Enterprise Workflow</h3>
+
+            <ul>
+              <li>
+                Embedded AI directly into Dynamics 365 rather than forcing
+                responders to switch applications.
+              </li>
+              <li>
+                Defined prompt library, AI panel, response history and feedback
+                interactions.
+              </li>
+              <li>
+                Connected AI telemetry with CRM records for audit and future
+                improvement.
+              </li>
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         BUSINESS VALUE DIAGRAM
+    ============================================================= -->
+
+    <section class="architecture-section">
+
+      <div class="container">
+
+        <div class="section-label">11 — Executive Outcome Model</div>
+
+        <h2>Operational Efficiency + Clinical Safety</h2>
+
+        <div class="architecture">
+
+          <svg
+            viewBox="0 0 1000 500"
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Business outcome model"
+          >
+
+            <rect
+              width="1000"
+              height="500"
+              rx="18"
+              fill="#f8fafc"
+            />
+
+            <!-- BASELINE -->
+            <rect
+              x="350"
+              y="35"
+              width="300"
+              height="70"
+              rx="14"
+              fill="#ffffff"
+              stroke="#17375e"
+              stroke-width="2"
+            />
+
+            <text
+              x="500"
+              y="64"
+              text-anchor="middle"
+              font-size="16"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Baseline
+            </text>
+
+            <text
+              x="500"
+              y="87"
+              text-anchor="middle"
+              font-size="12"
+              fill="#667085"
+            >
+              ~150 chats / day
+            </text>
+
+            <!-- CONNECTOR -->
+            <line
+              x1="500"
+              y1="105"
+              x2="500"
+              y2="145"
+              stroke="#7b8794"
+              stroke-width="3"
+            />
+
+            <polygon
+              points="500,145 493,133 507,133"
+              fill="#7b8794"
+            />
+
+            <!-- LEFT -->
+            <rect
+              x="70"
+              y="160"
+              width="390"
+              height="200"
+              rx="16"
+              fill="#eaf4fa"
+              stroke="#55a9c9"
+              stroke-width="2"
+            />
+
+            <text
+              x="265"
+              y="192"
+              text-anchor="middle"
+              font-size="17"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Operational Efficiency
+            </text>
+
+            <text
+              x="105"
+              y="230"
+              font-size="13"
+              fill="#344054"
+            >
+              • Documentation: -50% time
+            </text>
+
+            <text
+              x="105"
+              y="263"
+              font-size="13"
+              fill="#344054"
+            >
+              • Capacity: 1.6× surge absorb
+            </text>
+
+            <text
+              x="105"
+              y="296"
+              font-size="13"
+              fill="#344054"
+            >
+              • AI adoption: &gt;75%
+            </text>
+
+            <text
+              x="105"
+              y="329"
+              font-size="13"
+              fill="#344054"
+            >
+              • Lower context switching
+            </text>
+
+            <!-- RIGHT -->
+            <rect
+              x="540"
+              y="160"
+              width="390"
+              height="200"
+              rx="16"
+              fill="#edf7f0"
+              stroke="#3e9b68"
+              stroke-width="2"
+            />
+
+            <text
+              x="735"
+              y="192"
+              text-anchor="middle"
+              font-size="17"
+              font-weight="700"
+              fill="#10233f"
+            >
+              Clinical Safety
+            </text>
+
+            <text
+              x="575"
+              y="230"
+              font-size="13"
+              fill="#344054"
+            >
+              • Real-time risk coverage
+            </text>
+
+            <text
+              x="575"
+              y="263"
+              font-size="13"
+              fill="#344054"
+            >
+              • Monotonic escalation
+            </text>
+
+            <text
+              x="575"
+              y="296"
+              font-size="13"
+              fill="#344054"
+            >
+              • Human-in-the-loop
+            </text>
+
+            <text
+              x="575"
+              y="329"
+              font-size="13"
+              fill="#344054"
+            >
+              • Full AI audit trail
+            </text>
+
+            <!-- CONNECTORS -->
+            <line
+              x1="265"
+              y1="360"
+              x2="400"
+              y2="410"
+              stroke="#2878b8"
+              stroke-width="3"
+            />
+
+            <line
+              x1="735"
+              y1="360"
+              x2="600"
+              y2="410"
+              stroke="#3e9b68"
+              stroke-width="3"
+            />
+
+            <!-- OUTCOME -->
+            <rect
+              x="280"
+              y="410"
+              width="440"
+              height="60"
+              rx="14"
+              fill="#10233f"
+            />
+
+            <text
+              x="500"
+              y="436"
+              text-anchor="middle"
+              font-size="16"
+              font-weight="700"
+              fill="#ffffff"
+            >
+              Scalable Crisis Care
+            </text>
+
+            <text
+              x="500"
+              y="456"
+              text-anchor="middle"
+              font-size="11"
+              fill="#cbd8e6"
+            >
+              without replacing human responders
+            </text>
+
+          </svg>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         PRODUCT / SOURCE LINKS
+    ============================================================= -->
+
+    <section>
+
+      <div class="container">
+
+        <div class="section-label">12 — Product Evidence</div>
+
+        <h2>Product &amp; Knowledge References</h2>
+
+        <p class="section-intro">
+          These references provide context for the technology layer used in
+          the case study and are useful for recruiters evaluating the depth
+          of product and platform knowledge behind the strategy.
+        </p>
+
+        <div class="source-list">
+
+         
+
+          <div class="source-item">
+            <span>
+              WhatsApp4Dynamics — Official Product Page
+            </span>
+            <a
+              href="https://www.inogic.com/product/integrations/whatsapp-dynamics-365-crm-integration/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Inogic Product Page →
+            </a>
+          </div>
+
+          <div class="source-item">
+            <span>
+              WhatsApp4Dynamics — InoWiz AI Integration
+            </span>
+            <a
+              href="https://docs.inogic.com/whatsapp4dynamics/ai-integration-inowiz-copilot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Product Documentation →
+            </a>
+          </div>
+
+          <div class="source-item">
+            <span>
+              InoWiz Copilot — AI Chat Panel
+            </span>
+            <a
+              href="https://docs.inogic.com/whatsapp4dynamics/ai-integration-inowiz-copilot/inowiz-copilot-ai-chat-panel"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              User Documentation →
+            </a>
+          </div>
+
+          <div class="source-item">
+            <span>
+              InoWiz — AI Text Rephrase Panel
+            </span>
+            <a
+              href="https://docs.inogic.com/whatsapp4dynamics/ai-integration-inowiz-copilot/inowiz-ai-text-rephrase-panel"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              User Documentation →
+            </a>
+          </div>
+
+          <div class="source-item">
+            <span>
+              Webinar — Smarter Omnichannel Communication with AI + WhatsApp,
+              SMS &amp; LiveChat in Dynamics 365
+            </span>
+            <a
+              href="https://www.youtube.com/watch?v=Jgnq20uHrVo"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Watch Webinar →
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ============================================================
+         RECRUITER TAKEAWAY
+    ============================================================= -->
+
+    <section class="architecture-section">
+
+      <div class="container">
+
+        <div class="card" style="padding:36px;">
+
+          <div class="section-label">Recruiter Takeaway</div>
+
+          <h2>
+            Why this demonstrates Healthcare AI Strategy capability
+          </h2>
+
+          <p>
+            This case demonstrates the ability to move across the full
+            healthcare AI strategy stack:
+          </p>
+
+          <div class="strategy-grid">
+
+            <div>
+              <strong>Business Strategy</strong>
+              <p>
+                Identify operational bottlenecks and connect AI initiatives
+                to measurable service outcomes.
+              </p>
+            </div>
+
+            <div>
+              <strong>AI Product Strategy</strong>
+              <p>
+                Translate user workflows into prompts, AI panels, feedback
+                loops and configurable product capabilities.
+              </p>
+            </div>
+
+            <div>
+              <strong>Responsible AI</strong>
+              <p>
+                Establish human oversight, escalation rules, auditability
+                and safety boundaries for high-stakes use cases.
+              </p>
+            </div>
+
+            <div>
+              <strong>Enterprise Integration</strong>
+              <p>
+                Embed AI into Dynamics 365 and WhatsApp workflows rather than
+                creating a disconnected AI experience.
+              </p>
+            </div>
+
+          </div>
+
+          <div
+            style="
+              margin-top:25px;
+              padding:18px;
+              background:#f5f8fb;
+              border-radius:12px;
+              color:#344054;
+            "
+          >
+            <strong>Strategic thesis:</strong>
+            In high-stakes healthcare, the most valuable AI is not necessarily
+            the AI that makes the most decisions. It is the AI that helps the
+            right human make the right decision faster, with the right context,
+            while leaving a defensible trail of what happened.
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+
+  <footer>
+
+    <div class="container">
+
+      <strong>
+        Healthcare AI Strategist Portfolio
+      </strong>
+
+      <br />
+
+      Not-for-Profit Organization Hotline × WhatsApp4Dynamics × Dynamics 365 × InoWiz AI
+
+      <br /><br />
+
+      <span>
+        Selected operational metrics are presented as project-reported
+        outcomes supplied for this portfolio case study. Confidential,
+        clinical and personal information has been intentionally excluded.
+      </span>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
